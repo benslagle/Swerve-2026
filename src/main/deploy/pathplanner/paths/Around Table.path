@@ -1,0 +1,102 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 10.0,
+        "y": 0.0
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 10.30147656591967,
+        "y": -0.31615222875724047
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.25,
+        "y": 2.46
+      },
+      "prevControl": {
+        "x": 10.115445783132529,
+        "y": 2.0780120481927713
+      },
+      "nextControl": {
+        "x": 10.33305951755141,
+        "y": 2.6957988900400656
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.25,
+        "y": 2.46
+      },
+      "prevControl": {
+        "x": 7.684228915662649,
+        "y": 2.4714096385542166
+      },
+      "nextControl": {
+        "x": 8.499949179392912,
+        "y": 2.454959392813197
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.65,
+        "y": 0.0
+      },
+      "prevControl": {
+        "x": 8.110722891566267,
+        "y": 0.27586746987951766
+      },
+      "nextControl": {
+        "x": 8.872569026973341,
+        "y": -0.11385529514317735
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.0,
+        "y": 0.0
+      },
+      "prevControl": {
+        "x": 9.77960742968218,
+        "y": -0.11801319819708574
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 0.25,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": false
+}
